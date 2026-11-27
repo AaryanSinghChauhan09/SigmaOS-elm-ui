@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-elm-ui"
+version = "0.1.0"
+category = "platform"
+description = "Elm UI declarative layout engine integration for SigmaOS"
