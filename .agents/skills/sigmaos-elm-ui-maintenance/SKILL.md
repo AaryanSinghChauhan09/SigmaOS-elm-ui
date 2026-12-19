@@ -1,6 +1,6 @@
 ---
 name: sigmaos-elm-ui-maintenance
-description: Maintain SigmaOS-elm-ui (system): Elm UI declarative layout engine integration for SigmaOS
+description: "Maintain SigmaOS-elm-ui (system): Elm UI declarative layout engine integration for SigmaOS"
 ---
 
 # SigmaOS-elm-ui Maintenance & Parity Skill
