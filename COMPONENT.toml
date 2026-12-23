@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-elm-ui"
 version = "0.1.0"
-category = "platform"
+category = "Platform"
 description = "Elm UI declarative layout engine integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
